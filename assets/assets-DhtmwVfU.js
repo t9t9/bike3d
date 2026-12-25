@@ -1,1 +1,0 @@
-export{o as load}from"./assets-6VSfWR7X.js";
