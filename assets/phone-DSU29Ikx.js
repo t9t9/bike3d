@@ -1,0 +1,1 @@
+function e(){let e=new URLSearchParams(location.search);return e.has(`mobile`)?e.get(`mobile`)!==`0`:!!(navigator.userAgentData?.mobile||/Android|iPhone|iPad|iPod|Mobile|Quest/i.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1)}export{e as t};

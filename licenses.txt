@@ -1,0 +1,270 @@
+Bike3D - sources and licences
+=============================
+
+This file travels with every build of Bike3D. It lists the material by other
+people that is part of the program, and the notices that must stay with it.
+
+
+1. Music
+--------
+Music: "Ride That Train" by < e s c p > (https://escpmusic.itch.io/urbanarium),
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: cut, rearranged, looped and mixed with an added gamelan part.
+This credit is required wherever the music is heard, videos of the game included.
+
+
+2. Shoes of the two riders
+--------------------------
+Made from "TERREX FAST X GTX" and "TERREX FAST R", Google Scanned Objects.
+Copyright 2020 Google LLC. Licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+Changes: simplified, brand marks removed, textures baked again and recoloured.
+
+
+3. People
+---------
+Bodies: Blender Studio Human Base Meshes, CC0 1.0
+(https://www.blender.org/download/demo-files/). No credit is required.
+
+Face of the rider in front and the onlookers: Microsoft Rocketbox Avatar Library
+(https://github.com/microsoft/Microsoft-Rocketbox), reshaped, posed and repainted.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+4. Sound effects
+----------------
+159 recordings from Freesound (https://freesound.org), all released under CC0 1.0,
+cut, cleaned and layered. No credit is required.
+
+
+5. Surfaces, plants and objects
+-------------------------------
+All released under CC0 1.0. No credit is required.
+The authors are named here with thanks.
+
+Poly Haven, https://polyhaven.com/a/<name>
+  Barrel_02                       Jorge Camacho
+  anthurium_botany_01             Rob Tuytel, Rico Cilliers
+  asbestos_sheet_02               Amal Kumar
+  bamboo_wall_02                  Amal Kumar
+  bananas                         Alexander Shulha
+  barrel_03                       Serhii Khromov
+  brick_wall_006                  Jan Burghardt
+  calathea_orbifolia_01           Rob Tuytel, Rico Cilliers
+  cardboard_box_01                Rahul Chaudhary
+  cement_bag                      PierreB3D
+  clay_roof_tiles                 Amal Kumar
+  clay_roof_tiles_02              Amal Kumar
+  concrete_debris                 Amal Kumar
+  concrete_floor_damaged_01       Rob Tuytel
+  concrete_floor_worn_02          Dimitrios Savva
+  concrete_moss                   Rob Tuytel
+  concrete_wall_006               Dario Barresi, Charlotte Baglioni
+  concrete_wall_007               Dario Barresi, Rico Cilliers, Charlotte Baglioni
+  cotton_jersey                   colormass, Rico Cilliers
+  cracked_concrete                Dimitrios Savva
+  dirt_floor                      eye-candy.xyz
+  dirty_concrete                  Rob Tuytel
+  dry_branches_medium_01          Rico Cilliers
+  fern_02                         Rob Tuytel, Rico Cilliers
+  grass_bermuda_01                Rico Cilliers
+  grass_medium_01                 Rob Tuytel, Rico Cilliers
+  green_metal_rust                Rob Tuytel
+  grooved_concrete_driveway       Dimitrios Savva
+  kloofendal_43d_clear_puresky    Greg Zaal
+  namaqualand_rocks_01            Greg Zaal, Jenelle van Heerden
+  namaqualand_stones_01           Greg Zaal, Jenelle van Heerden
+  nettle_plant                    Rob Tuytel, Rico Cilliers
+  old_stone_wall                  Charlotte Baglioni
+  old_tyre                        MP
+  painted_plaster_wall            Amal Kumar
+  painted_wooden_bench            Kirill Sannikov
+  periwinkle_plant                Amal Kumar
+  planter_pot_clay                Amal Kumar
+  plastic_bottle_gallon           Rahul Chaudhary
+  plastic_crate_01                PierreB3D
+  plastic_crate_02                Fabi_G
+  plastic_jerrycan                Ulan Cabanilla
+  power_box_01                    Rico Cilliers, Yann Kervran
+  propane_tank                    Slinc
+  rough_plaster_03                Rob Tuytel
+  rough_plaster_brick_04          Rob Tuytel
+  rough_wood                      Rob Tuytel
+  rubble                          Amal Kumar
+  rust_coarse_01                  Dimitrios Savva, Rico Cilliers
+  rusty_metal_04                  Amal Kumar
+  rusty_painted_metal             Amal Kumar
+  shrub_01                        Rico Cilliers
+  shrub_02                        Rico Cilliers
+  shrub_03                        Rico Cilliers
+  shrub_04                        Rico Cilliers
+  shrub_sorrel_01                 Rico Cilliers
+  small_lpg_tank                  Ulan Cabanilla
+  trashbag                        Benny Weimer
+  weathered_planks                Dario Barresi, Dimitrios Savva
+  weed_plant_02                   Rob Tuytel, Rico Cilliers
+  white_rough_plaster             Rob Tuytel
+  wicker_basket_01                Kuutti Siitonen
+  wicker_basket_02                Kuutti Siitonen
+  wood_peeling_paint_weathered    Rob Tuytel, Dimitrios Savva
+  wooden_broom                    Balen
+  wooden_stool_01                 Kuutti Siitonen
+  worn_corrugated_iron            Jenelle van Heerden, Dimitrios Savva
+  worn_mossy_plasterwall          Amal Kumar
+
+ambientCG, https://ambientcg.com/a/<name>
+  Leather026
+
+
+6. Typeface
+-----------
+Bike Text, the typeface on screen, is a modified copy of Pretendard: only the
+characters Bike3D shows and the weights 400 to 800 are kept, and the name is
+changed because the licence reserves the original one.
+
+Pretendard
+Copyright (c) 2021 Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+It builds on Source (Copyright 2014-2021 Adobe), Inter (Copyright (c) 2016 The
+Inter Project Authors) and M PLUS 1 (Copyright 2021 The M+ FONTS Project Authors).
+SIL Open Font License 1.1. The full text is section 8 of this file.
+
+
+7. Program library
+------------------
+The mesh decoder comes from meshoptimizer (https://github.com/zeux/meshoptimizer).
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+8. SIL Open Font License 1.1
+----------------------------
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

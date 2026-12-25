@@ -1,0 +1,4 @@
+* -text
+*.md text eol=lf
+*.bin binary
+assets/** linguist-generated=true
